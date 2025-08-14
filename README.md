@@ -40,10 +40,10 @@ To run this project locally, simply clone the repository and open the `index.htm
 ### OUTPUT
 
 #### Dashboard
-![Dashboard](output/dashboard.png);
+![Dashboard](output/dashboard.png)
 
 #### Toggle view
-![List View](output/listView.png);
+![List View](output/listView.png)
 
 #### Search functionality
-![Search](output/search.png);
+![Search](output/search.png)
