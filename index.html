@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Public API Data Fetch</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <h1>User Data Dashboard</h1>
+        <p>Fetching and displaying user information from a public API.</p>
+    </header>
+
+    <main class="container">
+        <div class="controls-container">
+            <div class="search-container">
+                <i class="fas fa-search search-icon"></i>
+                <input type="text" id="searchInput" placeholder="Search users by name or email...">
+            </div>
+            <div class="view-toggle">
+                <button id="gridViewBtn" class="active" title="Grid View"><i class="fas fa-th-large"></i></button>
+                <button id="listViewBtn" title="List View"><i class="fas fa-list"></i></button>
+            </div>
+        </div>
+
+        <div id="userDataContainer" class="user-cards-container user-cards-grid">
+            <!-- User data will be dynamically inserted here by JavaScript -->
+        </div>
+
+        <div id="loadingIndicator" class="loading-indicator">
+            <div class="spinner"></div>
+            <p>Loading user data...</p>
+        </div>
+        <div id="error-message" class="error-message"></div>
+        <button id="reloadBtn" class="reload-btn">Reload Data</button>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
